@@ -29,8 +29,17 @@ def download_stock_data(ticker, years, file_name):
 
 if __name__ == "__main__":
     # Define the stocks and the time period (3 years)
-    stocks = ['AAPL', 'MSFT']
-    years_to_analyze = 20
+    stocks = ['INFY.NS',          # IT Services - Infosys
+    'RELIANCE.NS',      # Conglomerate - Reliance Industries
+    'HDFCBANK.NS',      # Banking - HDFC Bank
+    'ASIANPAINT.NS',    # FMCG - Asian Paints
+    'ULTRACEMCO.NS',    # Cement - UltraTech
+    'ADANIENT.NS',      # Infra & Logistics - Adani Ent.
+    'ITC.NS',           # FMCG + Tobacco
+    'LT.NS',            # Engineering & Construction - L&T
+    'SBIN.NS',          # PSU Banking - State Bank of India
+    'POWERGRID.NS']
+    years_to_analyze = 3
 
     # Loop through the stocks and download the data for each one
     for stock_ticker in stocks:
