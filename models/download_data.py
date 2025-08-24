@@ -39,7 +39,7 @@ if __name__ == "__main__":
     'LT.NS',            # Engineering & Construction - L&T
     'SBIN.NS',          # PSU Banking - State Bank of India
     'POWERGRID.NS']
-    years_to_analyze = 3
+    years_to_analyze = 10
 
     # Loop through the stocks and download the data for each one
     for stock_ticker in stocks:
