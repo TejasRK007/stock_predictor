@@ -21,8 +21,8 @@ ctk.set_default_color_theme("blue")
 # A modern, professional dark theme
 BG_COLOR = "#121212"        # Dark charcoal, almost black
 CARD_COLOR = "#1e1e1e"      # Slightly lighter than BG for cards
-ACCENT_COLOR = "#9e9e9e"    # Soft, elegant purple for accents
-SUCCESS_COLOR = "#03dac6"   # A cool, vibrant green-blue
+ACCENT_COLOR = "#ffffff"    # Soft, elegant for accents
+SUCCESS_COLOR = "#ffffff"   # A cool, vibrant green-blue
 ERROR_COLOR = "#cf6679"     # A subtle red for errors
 TEXT_COLOR = "#ffffff"      # Pure white for main text
 SUBTLE_TEXT_COLOR = "#b0b0b0" # Lighter gray for hints
